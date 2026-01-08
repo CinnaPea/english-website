@@ -1,0 +1,82 @@
+/* ===== Professional footer (reference-inspired) ===== */
+.footer-pro{
+  background: #2c4761;                /* calm navy */
+  color: rgba(255,255,255,.86);
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+
+.footer-title{
+  font-weight: 800;
+  font-size: .95rem;
+  color: #fff;
+  margin-bottom: .75rem;
+}
+
+.footer-text{
+  font-size: .9rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,.78);
+  margin-bottom: .75rem;
+}
+
+.footer-muted{
+  color: rgba(255,255,255,.62);
+}
+
+.footer-list{
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  display: grid;
+  gap: .45rem;
+}
+
+.footer-link{
+  color: rgba(255,255,255,.72);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .9rem;
+}
+.footer-link:hover{
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* dropdowns */
+.footer-select{
+  background: rgba(0,0,0,.25);
+  border: 1px solid rgba(255,255,255,.14);
+  color: rgba(255,255,255,.88);
+}
+.footer-select:focus{
+  box-shadow: none;
+  border-color: rgba(255,255,255,.25);
+}
+
+/* social buttons */
+.footer-social{
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #fff;
+  background: rgba(0,0,0,.25);
+  border: 1px solid rgba(255,255,255,.10);
+}
+.footer-social:hover{
+  background: rgba(255,255,255,.10);
+}
+
+/* bottom bar */
+.footer-bottom{
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+
+/* IMPORTANT: since you use fixed footer, ensure its height matches your layout */
+.app-footer{
+  min-height: var(--footer-min-h);
+}

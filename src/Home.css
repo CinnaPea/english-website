@@ -1,0 +1,217 @@
+/* =========================
+   HOME (British Council-ish)
+   Works with Bootstrap only
+   ========================= */
+
+/* Make sure app-main really clears fixed header/footer */
+:root{
+  --header-h: 64px;
+  --footer-h: 72px; /* keep your existing variable name consistent */
+}
+
+/* If you use fixed header/footer, this is the safest: */
+.app-main{
+  padding-top: calc(var(--header-h) + 16px);
+  padding-bottom: calc(var(--footer-h) + 24px);
+  min-height: 100svh; /* better on modern browsers than 100vh */
+}
+
+/* Hero */
+.home-hero{
+  padding: 44px 0 28px;
+  background: linear-gradient(135deg, #fff7fb 0%, #f6fbff 55%, #ffffff 100%);
+  border-bottom: 1px solid rgba(0,0,0,.06);
+}
+
+.home-eyebrow{
+  font-weight: 800;
+  letter-spacing: .3px;
+  color: rgba(0,0,0,.65);
+  text-transform: uppercase;
+  font-size: .8rem;
+}
+
+.home-title{
+  font-weight: 900;
+  letter-spacing: -.6px;
+  font-size: clamp(2.1rem, 3vw, 3rem);
+  line-height: 1.05;
+  margin: .5rem 0 .75rem;
+}
+
+.home-subtitle{
+  color: rgba(0,0,0,.65);
+  font-size: 1.05rem;
+  max-width: 52ch;
+}
+
+.home-cta{
+  border-radius: 14px;
+  padding: .7rem 1rem;
+  font-weight: 700;
+}
+
+.home-cta-outline{
+  border-radius: 14px;
+  padding: .7rem 1rem;
+  font-weight: 700;
+}
+
+.home-trust{
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  align-items: center;
+  color: rgba(0,0,0,.55);
+  font-size: .9rem;
+}
+
+.home-dot{
+  width: 10px; height: 10px;
+  border-radius: 999px;
+  background: #0d6efd;
+  box-shadow: 0 0 0 6px rgba(13,110,253,.10);
+}
+
+.home-sep{ opacity: .5; }
+
+/* right hero card */
+.home-hero-card{
+  border-radius: 18px;
+  background: rgba(255,255,255,.9);
+  border: 1px solid rgba(0,0,0,.06);
+  backdrop-filter: blur(6px);
+}
+
+.home-hero-card-body{
+  padding: 22px;
+}
+
+.home-mini-title{
+  font-weight: 900;
+  font-size: 1.05rem;
+}
+
+.home-mini-sub{
+  color: rgba(0,0,0,.65);
+  margin-top: .25rem;
+}
+
+.home-mini-foot{
+  color: rgba(0,0,0,.55);
+  font-size: .85rem;
+}
+
+/* Sections */
+.home-section{
+  padding: 30px 0;
+}
+
+.home-section-soft{
+  background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(248,250,252,1) 100%);
+  border-top: 1px solid rgba(0,0,0,.05);
+  border-bottom: 1px solid rgba(0,0,0,.05);
+}
+
+.home-h2{
+  font-weight: 900;
+  letter-spacing: -.4px;
+  margin: 0;
+}
+
+.home-h3{
+  font-weight: 900;
+  letter-spacing: -.2px;
+}
+
+.home-muted{
+  color: rgba(0,0,0,.62);
+}
+
+.home-link{
+  text-decoration: none;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+/* Path cards */
+.home-path{
+  border-radius: 18px;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.home-path:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 .9rem 1.8rem rgba(0,0,0,.10);
+}
+
+.home-icon{
+  font-size: 1.4rem;
+  width: 44px; height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(13,110,253,.10);
+  margin-bottom: 10px;
+}
+
+.home-path-title{
+  font-weight: 900;
+  margin-bottom: 6px;
+}
+
+.home-path-desc{
+  color: rgba(0,0,0,.62);
+  font-size: .95rem;
+}
+
+.home-path-cta{
+  text-decoration: none;
+  font-weight: 800;
+  color: #0d6efd;
+  padding: 0 1rem 1rem;
+  display: inline-block;
+}
+
+/* Steps */
+.home-step{
+  border-radius: 16px;
+}
+
+.home-step-num{
+  width: 34px; height: 34px;
+  border-radius: 12px;
+  background: rgba(0,0,0,.07);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.home-step-title{ font-weight: 900; }
+.home-step-desc{ color: rgba(0,0,0,.62); font-size: .92rem; }
+
+.home-note{
+  color: rgba(0,0,0,.55);
+  font-size: .9rem;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(13,110,253,.06);
+  border: 1px solid rgba(13,110,253,.10);
+}
+
+/* Level CTA */
+.home-level{
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255,247,251,1) 0%, rgba(246,251,255,1) 70%, rgba(255,255,255,1) 100%);
+  border: 1px solid rgba(0,0,0,.06);
+}
+
+.home-level-foot{ opacity: .9; }
+
+/* Safety spacer for fixed footer */
+.home-bottom-spacer{
+  height: 8px;
+}

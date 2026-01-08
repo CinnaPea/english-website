@@ -1,0 +1,231 @@
+:root{
+  --header-h: 64px;
+  --footer-h: 72px;
+}
+
+/* Reserve space globally so NOTHING can slip under fixed bars */
+html, body{
+  height: 100%;
+}
+
+body{
+  padding-top: var(--header-h);
+  padding-bottom: var(--footer-h);
+}
+
+/* Fixed header */
+.app-header{
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: var(--header-h);
+  z-index: 1030;
+}
+
+/* Fixed footer */
+.app-footer{
+  position: static;
+  bottom: 0; left: 0; right: 0;
+  min-height: var(--footer-h);
+  z-index: 1030;
+}
+
+/* app-main becomes simple spacing only */
+.app-main{
+  min-height: calc(100vh - var(--header-h) - var(--footer-h));
+  padding-top: 16px;
+  padding-bottom: 16px;
+  background: linear-gradient(
+      180deg,
+      #fff7fb 0%,
+      #fff 35%,
+      #f7fbff 100%
+    );
+}
+
+/* Optional: make the page feel less “flat” by giving sections a tiny separation */
+.app-main .page-hero-rule{
+  background: rgba(0,0,0,.10);
+}
+
+/* ===== Page header block ===== */
+.page-hero{
+  padding: 18px 0 8px;
+}
+.page-title{
+  font-size: 44px;
+  font-weight: 900;
+  letter-spacing: .2px;
+}
+.page-hero-rule{
+  margin-top: 14px;
+  height: 2px;
+  width: 100%;
+  background: rgba(0,0,0,.12);
+}
+
+/* ===== Course cards ===== */
+.course-card{
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.course-card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.12);
+}
+
+/* Image wrapper */
+.course-imgwrap{
+  position: relative;
+  background: #f3f4f6;
+  height: 170px;         /* adjust image height here */
+  overflow: hidden;
+}
+.course-imgwrap img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .25s ease;
+}
+
+/* Details collapsed by default */
+.course-details{
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .3s ease;
+}
+
+/* OPEN only when class is applied (controlled by openId) */
+.course-card.is-open .course-details{
+  max-height: 320px;
+}
+.course-card.is-open .course-imgwrap img{
+  transform: scale(1.03);
+}
+
+/* inner scroll container */
+.course-details-scroll{
+  max-height: 260px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+/* optional scrollbar styling */
+.course-details-scroll::-webkit-scrollbar{
+  width: 8px;
+}
+.course-details-scroll::-webkit-scrollbar-thumb{
+  background: rgba(0,0,0,.18);
+  border-radius: 8px;
+}
+.course-details-scroll::-webkit-scrollbar-track{
+  background: transparent;
+}
+
+/* CTA link (replaces button position) */
+.course-cta-link{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  font-weight: 700;
+  color: #0d6efd;
+  padding: 10px 12px;
+  border-radius: 10px;
+  transition: background-color .15s ease, color .15s ease, transform .1s ease;
+}
+.course-cta-link:hover{
+  background: rgba(13,110,253,.10);
+  color: #0b5ed7;
+}
+.course-cta-link:active{
+  transform: scale(.98);
+}
+
+/* ===== Category chip ===== */
+.category-chip{
+  display: inline-flex;
+  align-items: center;
+  padding: .45rem .9rem;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: .2px;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,.08);
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.06);
+}
+
+/* Login page polish (Bootstrap-friendly) */
+.auth-card{
+  border-radius: 18px;
+}
+
+.auth-mark{
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  letter-spacing: .5px;
+  color: #fff;
+  background: linear-gradient(135deg, #111 0%, #b71c1c 70%, #ff6a00 100%);
+  box-shadow: 0 10px 20px rgba(0,0,0,.14);
+}
+
+.auth-card {
+  border-radius: 18px;
+}
+
+.auth-input {
+  border-radius: 12px;
+  padding: 0.65rem 0.85rem;
+}
+
+.auth-input:focus {
+  box-shadow: 0 0 0 .18rem rgba(13,110,253,.15); /* bootstrap primary-ish */
+}
+
+.auth-btn {
+  border-radius: 12px;
+  padding: 0.7rem 1rem;
+  font-weight: 800;
+}
+
+.auth-btn:active {
+  transform: scale(0.99);
+}
+
+/* Optional: subtle hover lift (keeps your design “pro”, not flashy) */
+.auth-card:hover {
+  box-shadow: 0 1rem 2.2rem rgba(0,0,0,.10) !important;
+}
+
+.fw-black{
+  font-weight: 900;
+}
+
+.auth-btn{
+  border-radius: 12px;
+  padding: .7rem 1rem;
+  font-weight: 800;
+}
+
+.auth-btn:hover{
+  box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.12);
+}
+
+/* ===== Account/Auth cards (refined) ===== */
+.auth-card {
+  border-radius: 18px;
+}
+
+.fw-black {
+  font-weight: 900;
+}
+
+.auth-btn {
+  border-radius: 12px;
+  padding: 10px 12px;
+}
